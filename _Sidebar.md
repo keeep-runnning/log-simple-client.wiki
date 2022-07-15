@@ -4,5 +4,7 @@
 - [React Query에서 query key의 관리 및 구조 구상하기](https://github.com/rookie7my/log-learn-client/wiki/React-Query%EC%97%90%EC%84%9C-query-key%EC%9D%98-%EA%B4%80%EB%A6%AC-%EB%B0%8F-%EA%B5%AC%EC%A1%B0-%EA%B5%AC%EC%83%81%ED%95%98%EA%B8%B0)
 - [React Query 사용 시, custom hook을 사용해 코드 개선하기](https://github.com/rookie7my/log-learn-client/wiki/React-Query-%EC%82%AC%EC%9A%A9-%EC%8B%9C,-custom-hook%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 - [React Router를 이용해 인증이 필요한 페이지 접근 제어하기](https://github.com/rookie7my/log-learn-client/wiki/React-Router%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%9D%B8%EC%A6%9D%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%91%EA%B7%BC-%EC%A0%9C%EC%96%B4%ED%95%98%EA%B8%B0)
+- [서버와 통신: CORS 해결하기](https://github.com/rookie7my/log-learn-client/wiki/%EC%84%9C%EB%B2%84%EC%99%80-%ED%86%B5%EC%8B%A0:-CORS-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
+
 
 
