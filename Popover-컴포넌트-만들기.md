@@ -112,7 +112,7 @@ const Popover = () => {
 - unmount되는 요소에 애니메이션을 적용하기 애매하다.
   - closed 상태가 되어 Popover 내용물(Popover 메뉴 리스트) UI가 unmount되면, transition이나 animation이 수행되기 전에 바로 사라진다.
 #### 방법 2. `css` 이용하기
-- Popover 내용물이 열리고(나타나고) 닫히는(사리지는) 것을 `opacity`, `visibility` 속성의 `transition`을 이용해 처리한다.
+- Popover 내용물이 열리고(나타나고) 닫히는(사라지는) 것을 `opacity`, `visibility` 속성의 `transition`을 이용해 처리한다.
   - 초기 상태는 닫힌 상태이다.
 - 추가적으로, 열릴 때 `slide-down` 효과를 넣고, 닫힐 때 `slide-up` 효과를 줄 수 있다.
   - `transform-translateY`를 이용한다.
