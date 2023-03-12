@@ -78,7 +78,7 @@ axios가 proxy에 요청할 때 prefix `/api`를 `http://localhost:3000`에 굳�
 
 예를 들면, `http://localhost:3000`에 단지 favicon을 요청했을 뿐인데 이를 서버에 위임해 버리는 문제가 발생한다. 이를 방지하기 위해서 `/api`를 `http://localhost:3000`에 붙여서 proxy가 필요한 요청을 구분했다.
 
-## CORS 해결하기: 배포 환경에처 서버와 클라이언트에 CORS 설정하기
+## CORS 해결하기: 배포 환경에서 서버와 클라이언트에 CORS 설정하기
 
 배포 환경에서는 webpack dev server를 사용하지 않을 것이므로 proxy를 쓸 수 없다.
 
