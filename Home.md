@@ -1,5 +1,6 @@
 ## 📝 개발 일지
 
+- [CORS 해결하기](https://github.com/keeep-runnning/log-simple-client/wiki/CORS-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [React Quill 디자인 변경하기](https://github.com/keeep-runnning/log-simple-client/wiki/React-Quill-%EB%94%94%EC%9E%90%EC%9D%B8-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)
 - [인증이 필요한 페이지 보호하기](https://github.com/keeep-runnning/log-simple-client/wiki/%EC%9D%B8%EC%A6%9D%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%B4%ED%98%B8%ED%95%98%EA%B8%B0)
 - [비동기 요청 에러 핸들링 흐름 정리](https://github.com/keeep-runnning/log-simple-client/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%9A%94%EC%B2%AD-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81-%ED%9D%90%EB%A6%84-%EC%A0%95%EB%A6%AC)
