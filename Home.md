@@ -1,5 +1,6 @@
 ## 📝 개발 일지
 
+- [React Router: parent route에서 child route로 값 전달하기](https://github.com/keeep-runnning/log-simple-client/wiki/React-Router:-parent-route%EC%97%90%EC%84%9C-child-route%EB%A1%9C-%EA%B0%92-%EC%A0%84%EB%8B%AC%ED%95%98%EA%B8%B0)
 - [code splitting을 위해 router 구조 변경하기](https://github.com/keeep-runnning/log-simple-client/wiki/code-splitting%EC%9D%84-%EC%9C%84%ED%95%B4-router-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)
 - [code splitting](https://github.com/keeep-runnning/log-simple-client/wiki/code-splitting)
 - [React Query를 이용해 블로그 포스트 목록 infinite scroll 구현하기](https://github.com/keeep-runnning/log-simple-client/wiki/React-Query%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EB%B8%94%EB%A1%9C%EA%B7%B8-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-infinite-scroll-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
