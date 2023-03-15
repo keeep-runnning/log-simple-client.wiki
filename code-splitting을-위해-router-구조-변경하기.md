@@ -70,7 +70,7 @@ react router 문서에서 단일 route 이외에, route의 묶음도 lazy loadin
     }
     ```
 
-2. 전체적인 라우팅을 하는 App 컴포넌트에서 `lazy-loaded React component`로 선언된 `Blogs` 컴포넌트를 `blogs/:username/*`와 연결하면 된다. `blogs/:username`이 아니라 꼭 `blogs/:username/*`에 연결해야 한다. `blogs/:username`에 연결하면 제대로 라우팅 되지 않는다. `일반 컴포넌트`를(예를 들면, `Home` 컴포넌트) 라우트로 등록하는 것과 `Routes`를(`Blog` 컴포넌트) 라우트로 등록하는 것의 차이점이다.
+2. 전체적인 라우팅을 하는 App 컴포넌트에서 `lazy-loaded React component`로 선언된 `Blogs` 컴포넌트를 `blogs/:username/*`와 연결하면 된다. `blogs/:username`이 아니라 꼭 `blogs/:username/*`에 연결해야 한다. `blogs/:username`에 연결하면 제대로 라우팅 되지 않는다. `일반 컴포넌트`를(예를 들면, `Home` 컴포넌트) 라우트로 등록하는 것과 `Routes`를(`Blogs` 컴포넌트) 라우트로 등록하는 것의 차이점이다.
 
     ```tsx
     ...
