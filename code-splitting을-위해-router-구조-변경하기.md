@@ -41,7 +41,7 @@ export default function App() {
 - `Route-based code splitting`을 위해 lazy 함수를 호출해 BlogLayout, BlogOwnerPostList, BlogOwnerIntroduction을 `lazy-loaded React component`로 만들었다. 따라서 이 컴포넌트들이 필요할 때, 컴포넌트 코드를 클라이언트로 가져온다.
 
 - 유저가 `blogs/test-user`에 있다가 처음으로 `blogs/test-user/introduction`이동하면 BlogOwnerIntroduction 컴포넌트 코드가 없기 때문에 **BlogLayout을 감싸는 Suspense**에 정해준 fallback이 rendering 된다.
-  - BlogOwnerIntroduction와 가장 가까운 Suspense는 BlogLayout을 감싸는 Suspense이다.
+  - BlogOwnerIntroduction과 가장 가까운 Suspense는 BlogLayout을 감싸는 Suspense이다.
   - BlogOwnerIntroduction 코드를 가져오는 동안, **BlogLayout 위치에 fallback이 나타나서 사용자 경험상 좋지 않다.**
   - 이를 해결하기 위해 child route의 컴포넌트인 BlogOwnerPostList, BlogOwnerIntroduction를 감싸는 Suspense를 별도로 둘 수 있다.
   - child route의 컴포넌트 각각을 Suspense로 감싸는 것도 해결방안이 될 수 있지만, **사용자가 이미 `blogs/*` 위치에 있다면, blogs 하위에 있는 모든 컴포넌트를 한 번에 가져오는 것이 더 좋을 것 같다.**
