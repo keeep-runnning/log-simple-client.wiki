@@ -12,7 +12,6 @@
 - [Vercel 말고 cloudtype에 배포한 이유](https://github.com/keeep-runnning/log-simple-client/wiki/Vercel-%EB%A7%90%EA%B3%A0-cloudtype%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - [Webpack으로 React 개발환경 설정하기(TypeScript 설정 추가)](https://github.com/keeep-runnning/log-learn-client/wiki/Webpack%EC%9C%BC%EB%A1%9C-React-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0(TypeScript-%EC%84%A4%EC%A0%95-%EC%B6%94%EA%B0%80))
 - [Webpack으로 React 개발환경 설정하기](https://github.com/keeep-runnning/log-learn-client/wiki/Webpack%EC%9C%BC%EB%A1%9C-React-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
-- [React Query 사용 시, custom hook을 사용해 코드 개선하기](https://github.com/rookie7my/log-learn-client/wiki/React-Query-%EC%82%AC%EC%9A%A9-%EC%8B%9C,-custom-hook%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 
 ### old
 
