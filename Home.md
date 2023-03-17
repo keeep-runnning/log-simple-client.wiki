@@ -1,5 +1,6 @@
 ## 📝 개발 일지
 
+- [axios interceptor와 custom error class로 코드 개선하기](https://github.com/keeep-runnning/log-simple-client/wiki/axios-interceptor%EC%99%80-custom-error-class%EB%A1%9C-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 - [historyApiFallback 옵션을 설정했는데도 가끔 빈 화면이 나타나는 문제 해결](https://github.com/keeep-runnning/log-simple-client/wiki/historyApiFallback-%EC%98%B5%EC%85%98%EC%9D%84-%EC%84%A4%EC%A0%95%ED%96%88%EB%8A%94%EB%8D%B0%EB%8F%84-%EA%B0%80%EB%81%94-%EB%B9%88-%ED%99%94%EB%A9%B4%EC%9D%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 - [React Query: custom hook을 정의한 이유](https://github.com/keeep-runnning/log-simple-client/wiki/React-Query:-custom-hook%EC%9D%84-%EC%A0%95%EC%9D%98%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - [React Query: Query Key 관리 및 구조 구상하기](https://github.com/keeep-runnning/log-simple-client/wiki/React-Query:-Query-Key-%EA%B4%80%EB%A6%AC-%EB%B0%8F-%EA%B5%AC%EC%A1%B0-%EA%B5%AC%EC%83%81%ED%95%98%EA%B8%B0)
