@@ -1,5 +1,6 @@
 ## 📝 개발 일지
 
+- [form 외부의 button에서 form 제출하기](https://github.com/keeep-runnning/log-simple-client/wiki/form-%EC%99%B8%EB%B6%80%EC%9D%98-button%EC%97%90%EC%84%9C-form-%EC%A0%9C%EC%B6%9C%ED%95%98%EA%B8%B0)
 - [블로그 포스트 목록 key의 invalidate가 제대로 동작하지 않는 문제 해결](https://github.com/keeep-runnning/log-simple-client/wiki/%EB%B8%94%EB%A1%9C%EA%B7%B8-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-key%EC%9D%98-invalidate%EA%B0%80-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 - [Axios는 날짜 시각 형태의 문자열을 알아서 Date 객체로 변환하지 않는다](https://github.com/keeep-runnning/log-simple-client/wiki/Axios%EB%8A%94-%EB%82%A0%EC%A7%9C-%EC%8B%9C%EA%B0%81-%ED%98%95%ED%83%9C%EC%9D%98-%EB%AC%B8%EC%9E%90%EC%97%B4%EC%9D%84-%EC%95%8C%EC%95%84%EC%84%9C-Date-%EA%B0%9D%EC%B2%B4%EB%A1%9C-%EB%B3%80%ED%99%98%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94%EB%8B%A4)
 - [axios interceptor와 custom error class로 코드 개선하기](https://github.com/keeep-runnning/log-simple-client/wiki/axios-interceptor%EC%99%80-custom-error-class%EB%A1%9C-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
