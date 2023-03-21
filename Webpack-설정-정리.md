@@ -81,7 +81,8 @@ module.exports = {
     filename: "[name].js",
     /* 
       code splitting으로 bundle 파일이 여러 개의 chunk로 나누어졌을 때,
-      chunk 파일의 이름 설정
+      chunk 파일의 이름 설정.
+      [name]은 webpack이 알고 있는, chunk의 이름으로 치환된다.
     */
     chunkFilename: "[name].chunk.js",
     /*
