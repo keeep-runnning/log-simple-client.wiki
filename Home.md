@@ -1,5 +1,6 @@
 ## 📝 개발 일지
 
+- [프로젝트에서 TypeScript를 사용하기 위한 설정](https://github.com/keeep-runnning/log-simple-client/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-TypeScript%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%84%A4%EC%A0%95)
 - [Webpack 설정 정리](https://github.com/keeep-runnning/log-simple-client/wiki/Webpack-%EC%84%A4%EC%A0%95-%EC%A0%95%EB%A6%AC)
 - [form 외부의 button에서 form 제출하기](https://github.com/keeep-runnning/log-simple-client/wiki/form-%EC%99%B8%EB%B6%80%EC%9D%98-button%EC%97%90%EC%84%9C-form-%EC%A0%9C%EC%B6%9C%ED%95%98%EA%B8%B0)
 - [블로그 포스트 목록 key의 invalidate가 제대로 동작하지 않는 문제 해결](https://github.com/keeep-runnning/log-simple-client/wiki/%EB%B8%94%EB%A1%9C%EA%B7%B8-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-key%EC%9D%98-invalidate%EA%B0%80-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
