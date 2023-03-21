@@ -231,4 +231,4 @@ module.exports = {
 - `webpack`은 webpack을 이용해 build 하는 명령어
 - `webpack serve`는 webpack dev server를 실행시키는 명령어
 - `--node-env` 옵션으로 `webpack 설정 파일`과 `애플리케이션` 모두에서 사용할 수 있는 `process.env.NODE_ENV`를 설정할 수 있다.
-- `--analyze` 옵션으로 `webpack-bundle-analyzer`을 통해 bundle을 분석할 수 있다. 단 `webpack-bundle-analyzer` 패키지의 설치가 필요하다.
+- `--analyze` 옵션으로 `webpack-bundle-analyzer`를 통해 bundle을 분석할 수 있다. 단 `webpack-bundle-analyzer` 패키지의 설치가 필요하다.
