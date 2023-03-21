@@ -17,4 +17,3 @@
 - [비동기 요청 에러 핸들링 흐름 정리](https://github.com/keeep-runnning/log-simple-client/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%9A%94%EC%B2%AD-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81-%ED%9D%90%EB%A6%84-%EC%A0%95%EB%A6%AC)
 - [Vercel 말고 cloudtype에 배포한 이유](https://github.com/keeep-runnning/log-simple-client/wiki/Vercel-%EB%A7%90%EA%B3%A0-cloudtype%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - [Webpack으로 React 개발환경 설정하기(TypeScript 설정 추가)](https://github.com/keeep-runnning/log-learn-client/wiki/Webpack%EC%9C%BC%EB%A1%9C-React-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0(TypeScript-%EC%84%A4%EC%A0%95-%EC%B6%94%EA%B0%80))
-- [Webpack으로 React 개발환경 설정하기](https://github.com/keeep-runnning/log-learn-client/wiki/Webpack%EC%9C%BC%EB%A1%9C-React-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
