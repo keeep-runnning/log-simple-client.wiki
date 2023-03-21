@@ -46,7 +46,7 @@ const ForkTsCheckerWebpackPlugin = require("fork-ts-checker-webpack-plugin");
 /*
   terser-webpack-plugin
 
-  JavaScript minify 하기 위해 terser를 적용하는 plugin.
+  JavaScript를 minify 하기 위해 terser를 적용하는 plugin.
   webpack 5는 추가설정 없이 기본적으로 TerserPlugin을 사용한다.
   하지만 terser 관련 설정을 수정하기 위해서는 webpack 5를 사용하는 경우도
   이 플러그인을 설치해야 한다.
