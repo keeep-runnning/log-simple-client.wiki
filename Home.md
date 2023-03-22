@@ -1,5 +1,6 @@
 ## 📝 개발 일지
 
+- [이미지를 import 할 때 발생하는 타입스크립트 에러 해결](https://github.com/keeep-runnning/log-simple-client/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A5%BC-import-%ED%95%A0-%EB%95%8C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0)
 - [프로젝트에서 TypeScript를 사용하기 위한 설정](https://github.com/keeep-runnning/log-simple-client/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-TypeScript%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%84%A4%EC%A0%95)
 - [Webpack 설정 정리](https://github.com/keeep-runnning/log-simple-client/wiki/Webpack-%EC%84%A4%EC%A0%95-%EC%A0%95%EB%A6%AC)
 - [form 외부의 button에서 form 제출하기](https://github.com/keeep-runnning/log-simple-client/wiki/form-%EC%99%B8%EB%B6%80%EC%9D%98-button%EC%97%90%EC%84%9C-form-%EC%A0%9C%EC%B6%9C%ED%95%98%EA%B8%B0)
