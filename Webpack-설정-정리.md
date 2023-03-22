@@ -119,7 +119,7 @@ module.exports = {
                 preset-react
                 
                 react 코드를 js로 트랜스파일 한다.
-                옵션은 emotion를 사용하기 위한 설정으로, emotion 공식 문서를 참조하면 된다.
+                옵션은 emotion을 사용하기 위한 설정으로, emotion 공식 문서를 참조하면 된다.
               */
               [
                 "@babel/preset-react",
